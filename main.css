@@ -1,0 +1,157 @@
+:root {
+    --green: #00FF4D;
+    --green-dark: #00cc3f;
+    --dark-bg: #0d0d0d;
+    --dark-panel: #1c1c1c;
+    --light-bg: #ffffff;
+    --light-panel: #f4f4f4;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* BODY GENERAL */
+body {
+    min-height: 100vh;
+}
+
+/* MODO CLARO */
+body.light {
+    background: var(--light-bg);
+    color: #000000;
+}
+
+/* MODO OSCURO */
+body.dark {
+    background: var(--dark-bg);
+    color: #ffffff;
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 280px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Sidebar por modo */
+body.light .sidebar {
+    background: var(--light-panel);
+    color: #000000;
+}
+
+body.dark .sidebar {
+    background: var(--dark-panel);
+    color: #ffffff;
+}
+
+/* PERFIL */
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--green);
+    margin-bottom: 10px;
+}
+
+.profile h3 {
+    font-size: 18px;
+}
+
+/* Email */
+.email {
+    font-size: 12px;
+    opacity: 0.75;
+}
+
+body.light .email {
+    color: #555555;
+}
+
+body.dark .email {
+    color: #cccccc;
+}
+
+.course {
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* MENU */
+.menu {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu a {
+    text-decoration: none;
+    color: inherit;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition: background 0.2s, color 0.2s;
+}
+
+/* Hover claro */
+body.light .menu a:hover {
+    background: var(--green);
+    color: #000000;
+}
+
+/* Hover oscuro */
+body.dark .menu a:hover {
+    background: var(--green-dark);
+    color: #ffffff;
+}
+
+/* LOGOUT */
+.logout {
+    background: transparent;
+    border: 2px solid red;
+    color: red;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.logout:hover {
+    background: red;
+    color: white;
+}
+
+/* CONTENIDO */
+.content {
+    flex: 1;
+    padding: 40px;
+}
+
+/* Contenido por modo */
+body.light .content {
+    background: var(--light-bg);
+    color: #000000;
+}
+
+body.dark .content {
+    background: var(--dark-bg);
+    color: #ffffff;
+}

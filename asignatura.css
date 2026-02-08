@@ -1,0 +1,96 @@
+:root {
+    --green: #00FF4D;
+    --green-dark: #00cc3f;
+    --dark-bg: #0d0d0d;
+    --dark-panel: #1c1c1c;
+    --light-bg: #ffffff;
+    --light-panel: #f4f4f4;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MODOS */
+body.light {
+    background: var(--light-bg);
+    color: #000;
+}
+
+body.dark {
+    background: var(--dark-bg);
+    color: #fff;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 80%;
+    max-width: 800px;
+    background: var(--light-panel);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+body.dark .container {
+    background: var(--dark-panel);
+}
+
+/* TITULO */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--green);
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+thead {
+    background: var(--green);
+    color: #000;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+body.dark tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* BOTÓN ATRÁS */
+.back-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 12px 20px;
+    background: var(--green);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background: var(--green-dark);
+}

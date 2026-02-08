@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ovy 2.0 | Usuario</title>
+    <link rel="stylesheet" href="usuario.css">
+
+    <!-- Aplicar tema guardado -->
+    <script>
+        const theme = localStorage.getItem("theme") || "light";
+        document.addEventListener("DOMContentLoaded", () => {
+            document.body.classList.remove("light", "dark");
+            document.body.classList.add(theme);
+        });
+    </script>
+</head>
+
+<body>
+
+<div class="profile-container">
+    <h1>Perfil del estudiante</h1>
+
+    <div class="profile-card">
+        <img src="img/student.jpg" alt="Foto del estudiante">
+
+        <div class="info">
+            <p><strong>Nombre:</strong> Jose Raul Martinez Alvares</p>
+            <p><strong>Edad:</strong> 18 años</p>
+            <p><strong>Documento de identidad:</strong> 277.392.67</p>
+            <p><strong>Correo electrónico:</strong><br>
+                prototipo.ovy@losmejoresprogramadores.ru
+            </p>
+            <p><strong>Materias en las que se destaca:</strong><br>
+                Fisicoculturismo & Modelaje
+            </p>
+            <p><strong>Curso:</strong> 12-03</p>
+            <p class="grade"><strong>Calificación general:</strong> 8.4</p>
+        </div>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">⬅ Atrás</button>
+</div>
+
+<script src="usuario.js"></script>
+</body>
+</html>

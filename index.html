@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ovy 2.0 | Iniciar sesión</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Aplicar tema guardado antes de cargar -->
+    <script>
+        const theme = localStorage.getItem("theme") || "light";
+        document.documentElement.className = theme;
+    </script>
+</head>
+
+<body class="light">
+
+    <!-- BOTÓN MODO CLARO / OSCURO -->
+    <div class="theme-toggle">
+        <button id="toggleTheme">🌙 / ☀️</button>
+    </div>
+
+    <!-- CONTENEDOR LOGIN -->
+    <div class="login-container">
+        <h1>Ovy <span>2.0</span></h1>
+
+        <form id="loginForm">
+            <input 
+                type="text" 
+                id="user" 
+                placeholder="Nº de Identificación / Email" 
+                required
+            >
+
+            <input 
+                type="password" 
+                id="password" 
+                placeholder="Contraseña" 
+                required
+            >
+
+            <select id="role">
+                <option value="estudiante">Estudiante</option>
+                <option value="docente">Docente</option>
+                <option value="acudiente">Acudiente</option>
+            </select>
+
+            <p id="error" class="error"></p>
+
+            <button type="submit">Iniciar sesión</button>
+        </form>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+:root {
+    --green-light: #00FF4D;
+    --green-dark: #00cc3f;
+    --white: #ffffff;
+    --black: #0d0d0d;
+    --gray-dark: #1c1c1c;
+    --gray-light: #f4f4f4;
+    --error: #ff3b3b;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* MODOS */
+body.light {
+    background: var(--white);
+    color: #000;
+}
+
+body.dark {
+    background: var(--black);
+    color: var(--white);
+}
+
+/* TOGGLE */
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.theme-toggle button {
+    background: none;
+    border: 2px solid var(--green-light);
+    color: inherit;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* LOGIN */
+.login-container {
+    background: var(--gray-light);
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    transition: background 0.3s;
+}
+
+body.dark .login-container {
+    background: var(--gray-dark);
+}
+
+.login-container h1 {
+    margin-bottom: 25px;
+}
+
+.login-container span {
+    color: var(--green-light);
+}
+
+.login-container input,
+.login-container select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+body.dark input,
+body.dark select {
+    background: #2a2a2a;
+    color: white;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background: var(--green-light);
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: var(--green-dark);
+}
+
+/* ERROR */
+.error {
+    color: var(--error);
+    font-size: 14px;
+    margin-bottom: 10px;
+}

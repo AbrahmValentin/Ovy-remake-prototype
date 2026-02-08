@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ovy 2.0 | Mi horario</title>
+    <link rel="stylesheet" href="horario.css">
+
+    <!-- Aplicar tema guardado -->
+    <script>
+        const theme = localStorage.getItem("theme") || "light";
+        document.addEventListener("DOMContentLoaded", () => {
+            document.body.classList.remove("light", "dark");
+            document.body.classList.add(theme);
+        });
+    </script>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Mi horario</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Hora</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Matemáticas</td>
+                <td>Lengua Castellana</td>
+                <td>Matemáticas</td>
+                <td>Lengua Castellana</td>
+                <td>Filosofía</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Biología</td>
+                <td>Química</td>
+                <td>Biología</td>
+                <td>Química</td>
+                <td>Sociales</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Geometría</td>
+                <td>Estadística</td>
+                <td>Geometría</td>
+                <td>Estadística</td>
+                <td>Inglés</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td class="strong">Modelaje</td>
+                <td class="strong">Fisicoculturismo</td>
+                <td class="strong">Modelaje</td>
+                <td class="strong">Fisicoculturismo</td>
+                <td class="strong">Modelaje</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td class="strong">Fisicoculturismo</td>
+                <td class="strong">Modelaje</td>
+                <td class="strong">Fisicoculturismo</td>
+                <td class="strong">Modelaje</td>
+                <td class="strong">Fisicoculturismo</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Educación Física</td>
+                <td>Artística</td>
+                <td>Educación Física</td>
+                <td>Artística</td>
+                <td>Sociales</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <button class="back-btn" onclick="goBack()">⬅ Atrás</button>
+</div>
+
+<script src="horario.js"></script>
+</body>
+</html>

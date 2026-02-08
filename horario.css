@@ -1,0 +1,96 @@
+:root {
+    --green: #00FF4D;
+    --green-dark: #00cc3f;
+    --light-bg: #ffffff;
+    --dark-bg: #0d0d0d;
+    --light-panel: #f4f4f4;
+    --dark-panel: #1c1c1c;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s, color 0.3s;
+}
+
+body.light {
+    background: var(--light-bg);
+    color: #000;
+}
+
+body.dark {
+    background: var(--dark-bg);
+    color: #fff;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 900px;
+    background: var(--light-panel);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+body.dark .container {
+    background: var(--dark-panel);
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+thead {
+    background: var(--green);
+    color: #000;
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(0,0,0,0.05);
+}
+
+body.dark tbody tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+/* MATERIAS INTENSIVAS */
+.strong {
+    background: rgba(0, 255, 77, 0.4);
+    font-weight: bold;
+}
+
+/* BOTÓN */
+.back-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: var(--green);
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background: var(--green-dark);
+}
